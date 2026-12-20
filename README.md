@@ -1,17 +1,29 @@
-# Sevens Touch Lab
+# Sevens Match Lab
 
-[Open the lab](https://waynehaworth.github.io/sevens-touch-lab/) on a phone. Switch experiments along the bottom. Each link opens the same scoring drill with a different control scheme.
+[Play a full Sevens match against GPT v6](https://waynehaworth.github.io/sevens-touch-lab/tabletop/). Tap the current view name at the top left to switch at any decision. The pitch, dice, prompt and undo history travel with you.
 
-| Try | How to play |
+| Interface | Try it |
 | --- | --- |
-| [Sling](https://waynehaworth.github.io/sevens-touch-lab/sling/) | Pull the ball sideways to aim in the opposite direction. |
-| [Rip](https://waynehaworth.github.io/sevens-touch-lab/rip/) | Tear off unwanted routes until one remains. |
-| [Radio](https://waynehaworth.github.io/sevens-touch-lab/radio/) | Tune a route, then listen for risky steps. |
-| [Keys](https://waynehaworth.github.io/sevens-touch-lab/keys/) | Tap or hold the three keys to compose six steps. |
-| [Shadow](https://waynehaworth.github.io/sevens-touch-lab/shadow/) | Cross out lanes to choose the safest remaining route. |
+| [Tabletop](https://waynehaworth.github.io/sevens-touch-lab/tabletop/) | Lift a blue miniature and drop it on a safe square. Dice use a physics animation on supported devices. |
+| [Broadcast](https://waynehaworth.github.io/sevens-touch-lab/broadcast/) | Follow the action with a moving camera, portraits, commentary and instant replay. |
+| [Commander](https://waynehaworth.github.io/sevens-touch-lab/commander/) | Select a player, then compare movement odds, current tackle zones and possible next-turn threats. |
+| [One hand](https://waynehaworth.github.io/sevens-touch-lab/thumb/) | Cycle through players with the arrows, slide on the pad and tap it to select. |
+| [Apprentice](https://waynehaworth.github.io/sevens-touch-lab/apprentice/) | Reveal a suggested route or hide it to think first. Tap the coach's advice to see the reasoning and optionally play one step. |
 
-Undo edits your plan. Run it rolls the dice. Tap ? for help. Sound and vibration depend on device support.
+## Playing
 
-This repository contains the static demo built from the Sevens practice viewer. It shares a small script and stylesheet across all five folders. For local testing serve the repository root with a static HTTP server. No installation or build step is needed.
+You are blue. Tap a player and then a destination, or choose a special action. Tap a destination again or use the action button to commit a preview. Finish ends one player's action. End turn hands play over. Undo is for choices that have not rolled dice. Open the log at the top to see what happened.
 
-Unofficial, non-commercial fan project. See [LICENSE.txt](LICENSE.txt).
+Quick start uses the humans and an automatic formation. Match options lets you start a new game as the orcs, place your own formation, adjust the opponent's speed and download a replay. A new game replaces the current one.
+
+There is one local match per browser profile when storage is available. Use one active tab and the built-in switcher. Sharing a URL shares the interface, not the match. There is no account or external AI service.
+
+## Earlier experiments
+
+[Original six-step drills](https://waynehaworth.github.io/sevens-touch-lab/drills/) are still available. Their old direct links continue to work.
+
+## Build
+
+This is the static output from the mobile match proposal in bloodbowl-ai, gpt/tabletop commit 0a3abd2. Run node src/game/touch/build.mjs there. Copy dist/touch into this repository, preserving the drills and their assets. Serve over HTTP for local use.
+
+Unofficial, non-commercial fan project. See [LICENSE.txt](LICENSE.txt), [Three.js](three-LICENSE.txt) and [cannon-es](cannon-es-LICENSE.txt).
